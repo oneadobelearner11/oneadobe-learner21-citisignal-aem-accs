@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://author-p243754-e2407607.adobeaemcloud.com/bin/franklin.delivery/oneadobelearner11/oneadobe-learner21-citisignal-aem-accs/main
+    type: markup
+    suffix: .html
+folders:
+  /products/: /products/default
